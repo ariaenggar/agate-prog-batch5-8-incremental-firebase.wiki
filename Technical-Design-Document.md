@@ -10,45 +10,45 @@
  
 
 
-### 1. **Introduction**
+### **1. Introduction**
 
 The Incremental Coin merupakan sebuah casual idle game di mana pemain bisa mendapatkan koin baik secara otomatis atau menyentuh layar. Seiring berjalan waktu, koin-koin yang terkumpul dapat digunakan untuk membali tambahan sumber daya untuk meningkatkan pendapatan koin setiap waktunya.
 
-#### 1.1 **Purpose &amp; Objective**
+#### **1.1 Purpose &amp; Objective**
 
 The Incremental Coin ditargetkan untuk pemain casual yang ingin merasakan sensasi mendapatkan sesuatu dalam bermain game dengan cara yang sangat sederhana. Pada game ini bahkan resource dapat bertambah sendiri tanpa perlu menyentuh layar, namun yang didapatkan jika menyentuh layar akan lebih besar. Setelah sejumlah koin didapatkan, pemain bisa meng-unlock resource baru yang dapat mendatangkan koin lebih banyak atau menaikkan level resource yang sudah dimiliki.
 
-##### 1.2 **Project Scope**
+##### **1.2 Project Scope**
 
 Pada game ini akan mengimplementasikan fitur-fitur berikut:
 
-- UI tombol resource
-- Sistem pengumpul koin otomatis
-- Sistem pengumpul koin dengan menyentuh layar
-- Unlock resource baru
-- Menaikkan level resource yang sudah dimiliki
-- Pop-Up achievement
-- Load &amp; save data pada storage lokal
-- Load &amp; save data pada firebase storage
+* UI tombol resource
+* Sistem pengumpul koin otomatis
+* Sistem pengumpul koin dengan menyentuh layar
+* Unlock resource baru
+* Menaikkan level resource yang sudah dimiliki
+* Pop-Up achievement
+* Load &amp; save data pada storage lokal
+* Load &amp; save data pada firebase storage
 
-### 2. **Technical Overview**
-#### 2.1 **Target System Requirements**
+### **2. Technical Overview**
+#### **2.1 Target System Requirements**
 
 **Platform/OS** : Android 4.1 API Level 16
 **RAM** : 512 MB
 
-#### 2.2 **Tools Used**
+#### **2.2 Tools Used**
 
 | **Users** | **Tool** | **Use** |
 | --- | --- | --- |
 | **Programmer** | Java SDK | **JDK 1.8 &amp; JRE 1.8** |
 | **Programmer** | Unity | **Ver 2018.3.3f1** |
 
-####  2.3 **Engines &amp; Middleware**
+####  **2.3 Engines &amp; Middleware**
 
 Game ini akan dibuat dengan menggunakan Unity game engine. Pemanfaatan prefab, sistem komponen, dan scripting, dan fitur lainnya akan memudahkan pengembangan game ini.
 
-  2.4 **File Format**
+####  **2.4 File Format**
 
 | **File type** | **Extension** | **Description** |
 | --- | --- | --- |
@@ -56,84 +56,82 @@ Game ini akan dibuat dengan menggunakan Unity game engine. Pemanfaatan prefab, s
 | Code Script | .cs | Game script |
 | Game Scene | .unity | Unity scene file |
 
-  2.5 **Technical Code**
-    2.5.1 **Technical specification**
+#### **2.5 Technical Code**
+##### **2.5.1 Technical specification**
 
 | **Type** | **Description** |
 | --- | --- |
 | Platform | Android Mobile |
 | Programming Language | C# |
 
-3. **Technical Feature**
-3.1 **Resource**
+### **3. Technical Feature**
+#### **3.1 Resource**
 
 Bermacam resource yang digunakan sebagai faktor pengali jumlah koin yang didapatkan.
 
-3.1.1 Solution 1
+###### **3.1.1 Solution 1**
 
 Terdapat berbagai beberapa resource yang didefinisikan oleh array pada game object Game Manager. Semua resource ini kemudian akan ditampilkan sebagai UI.Button yang bisa diklik untuk upgrade atau unlock jika belum dimiliki.
 
-3.1.2 Selected Implementation
+###### **3.1.2 Selected Implementation**
 
 Solusi pertama yang dipilih
 
-3.2 **Auto Collect**
+#### **3.2 Auto Collect**
 
 Pemain otomatis mendapatkan koin tanpa melakukan apapun setiap sekian satu detik.
 
-**3.2.1 Solution 1**
+##### **3.2.1 Solution 1**
 
 Terdapat script GameManager.cs yang pada fungsi Update yang menghitung jika sudah lebih dari satu detik sejak delta waktu terakhir, maka akan memanggil fungsi CollectPerSecond().
 
-Solusi yang dipilih dan alasannya
-
-3.2.2 Selected Implementation
+#### **3.2.2 Selected Implementation**
 
 Solusi pertama yang dipilih
 
-3.3 **Collect By Click/Tap**
+#### **3.3 Collect By Click/Tap**
 
 Pemain mendapatkan koin setiap mengklik Tap Area
 
-3.3.1 **Solution 1**
+##### **3.3.1 Solution 1**
 
 Terdapat UI Panel _Tap Area_ yang akan menambahkan koin ke total koin yang kita miliki. Tap Area ini dipasangi handler pointer down untuk membaca saat tombol mouse diklik atau pemain melakukan tap.
 
-3.3.2 **Selected Implementation**
+##### **3.3.2 Selected Implementation**
 
 Solusi pertama dipilih
 
-3.4 **Upgrade Level**
+#### **3.4 Upgrade Level**
 
 Resource yang sudah dimiliki bisa diupgrade levelnya untuk menjadi faktor pengali mendapatkan koin lebih banyak.
 
-3.4.1 Solution 1
+##### **3.4.1 Solution 1**
 
 Pada game object Game Manager terdapat bagian skrip yang membaca jumlah koin yang dimiliki dibandingkan dengan harga upgrade resource. Jika resource sudah dimiliki, dan koin yang dimiliki lebih dari harga upgrade. Maka tombol resource tersebut bisa diklik untuk melakukan upgrade.
 
-3.4.2 Selected Implementation
+##### **3.4.2 Selected Implementation**
 
 Solusi pertama dipilih
 
-3.5 **Unlock Resource**
+#### **3.5 Unlock Resource**
 
 Pemain bisa mendapatkan resource baru yang bisa memiliki faktor pengali lebih besar sehingga bisa mendapatkan koin lebih banyak.
 
-3.5.1 Solution 1
+##### **3.5.1 Solution 1**
 
 Pada game object Game Manager terdapat bagian skrip yang membaca jumlah koin yang dimiliki dibandingkan dengan harga resource yang belum ter-unlock. Jika koin yang dimiliki lebih dari harga unlock. Maka tombol resource tersebut bisa diklik untuk melakukan unlock.
 
-3.5.2 Selected Implementation
+##### **3.5.2 Selected Implementation**
 
 Solusi pertama dipilih
 
-4. **Technical Design**
-  4.1 **Class Diagram**
+### ** 4. Technical Design**
+#### **4.1 Class Diagram**
 
-  4.2 **Activity Diagram**
+#### **4.2 Activity Diagram**
 
-5. **Administrative Data**
-  5.1 **Firebase**
+### **5. Administrative Data**
+#### **5.1 Firebase**
 
 | Item | Value | Note |
 | --- | --- | --- |
@@ -148,8 +146,8 @@ Solusi pertama dipilih
 | Package Name | com.ariaenggar.incremental |
  |
 
-6. **Reusable Codes**
+## **6. Reusable Codes**
 
 Tidak ada Reusable Code pada project ini
 
-7. **Other Notes**
+## **7. Other Notes**
