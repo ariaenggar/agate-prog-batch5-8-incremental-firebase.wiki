@@ -125,7 +125,7 @@ Pada game object Game Manager terdapat bagian skrip yang membaca jumlah koin yan
 
 Solusi pertama dipilih
 
-### ** 4. Technical Design**
+### **4. Technical Design**
 #### **4.1 Class Diagram**
 
 #### **4.2 Activity Diagram**
@@ -146,8 +146,8 @@ Solusi pertama dipilih
 | Package Name | com.ariaenggar.incremental |
  |
 
-## **6. Reusable Codes**
+### **6. Reusable Codes**
 
 Tidak ada Reusable Code pada project ini
 
-## **7. Other Notes**
+### **7. Other Notes**
