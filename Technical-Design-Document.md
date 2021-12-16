@@ -131,6 +131,8 @@ Solusi pertama dipilih
 
 #### **4.2 Activity Diagram**
 
+![incremental class diagram](https://user-images.githubusercontent.com/3667474/146383946-c751edc6-07ba-4a15-82ce-7400a3e3d2a7.png)
+
 ### **5. Administrative Data**
 #### **5.1 Firebase**
 
