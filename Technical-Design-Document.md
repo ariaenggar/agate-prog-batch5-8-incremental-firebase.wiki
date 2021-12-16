@@ -7,7 +7,6 @@
 | **Time** | **Ver** | **Author** | **Changes/improvement** |
 | --- | --- | --- | --- |
 | **8 Dec 2021** | 1 | Aria Enggar Pamungkas |
- 
 
 
 ### **1. Introduction**
@@ -128,7 +127,7 @@ Solusi pertama dipilih
 ### **4. Technical Design**
 #### **4.1 Class Diagram**
 
-
+![incremental class diagram](https://user-images.githubusercontent.com/3667474/146309242-88f70c65-e56e-45df-ac55-acbc52715247.png)
 
 #### **4.2 Activity Diagram**
 
